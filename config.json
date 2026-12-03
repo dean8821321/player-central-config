@@ -1,5 +1,5 @@
 {
-  "version": 70,
+  "version": 71,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -12,11 +12,6 @@
     "selection": "random_on_save"
   },
   "pages": [
-    {
-      "id": "dcad69c0-da1e-4696-acde-398532655dcf",
-      "name": "HANNAH KELLY",
-      "enabled": true
-    },
     {
       "id": "3de6722e-a491-479f-8f57-5a2dc228af0e",
       "name": "CHARLOTTE AMELIA",
@@ -43,9 +38,9 @@
     },
     {
       "id": "mvDgozJF1",
-      "title": "HANNAH KELLY - mvDgozJF1",
+      "title": "My Video Player - mvDgozJF1",
       "url": "https://cdn2.videy.co/mvDgozJF1.mp4",
-      "pageId": "dcad69c0-da1e-4696-acde-398532655dcf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -71,9 +66,9 @@
     },
     {
       "id": "tbW4gG3A1",
-      "title": "HANNAH KELLY - tbW4gG3A1",
+      "title": "My Video Player - tbW4gG3A1",
       "url": "https://cdn2.videy.co/tbW4gG3A1.mp4",
-      "pageId": "dcad69c0-da1e-4696-acde-398532655dcf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -99,9 +94,9 @@
     },
     {
       "id": "erNOdtts1",
-      "title": "HANNAH KELLY - erNOdtts1",
+      "title": "My Video Player - erNOdtts1",
       "url": "https://cdn.videy.co/erNOdtts1.mp4",
-      "pageId": "dcad69c0-da1e-4696-acde-398532655dcf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -127,9 +122,9 @@
     },
     {
       "id": "guegqYvz1",
-      "title": "HANNAH KELLY - guegqYvz1",
+      "title": "My Video Player - guegqYvz1",
       "url": "https://cdn.videy.co/guegqYvz1.mp4",
-      "pageId": "dcad69c0-da1e-4696-acde-398532655dcf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -148,9 +143,9 @@
     },
     {
       "id": "Gdk4QSUu1",
-      "title": "HANNAH KELLY - Gdk4QSUu1",
+      "title": "My Video Player - Gdk4QSUu1",
       "url": "https://cdn2.videy.co/Gdk4QSUu1.mp4",
-      "pageId": "dcad69c0-da1e-4696-acde-398532655dcf",
+      "pageId": null,
       "enabled": true
     },
     {
