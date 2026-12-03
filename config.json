@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -30,6 +30,11 @@
     {
       "id": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "name": "JENNA WHITAKER",
+      "enabled": true
+    },
+    {
+      "id": "0c949c38-375a-440a-a10b-996b4e6c1d31",
+      "name": "KAYLEE SUTTON",
       "enabled": true
     }
   ],
