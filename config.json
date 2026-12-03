@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -40,6 +40,11 @@
     {
       "id": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
       "name": "BRIANNA KELLER",
+      "enabled": true
+    },
+    {
+      "id": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
+      "name": "ZOE MITCHELL",
       "enabled": true
     }
   ],
