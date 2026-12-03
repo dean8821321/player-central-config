@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -213,6 +213,13 @@
       "title": "ZOE MITCHELL - dKXboswu1",
       "url": "https://cdn2.videy.co/dKXboswu1.mp4",
       "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
+      "enabled": true
+    },
+    {
+      "id": "CuEUl9jc1",
+      "title": "KEITH LEE - CuEUl9jc1",
+      "url": "https://cdn2.videy.co/CuEUl9jc1.mp4",
+      "pageId": "8b5261de-2e04-47b1-9588-412673539f3b",
       "enabled": true
     }
   ],
