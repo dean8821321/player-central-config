@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -165,6 +165,13 @@
       "title": "MARIE ROSE - 580eKj8y1",
       "url": "https://cdn2.videy.co/580eKj8y1.mp4",
       "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
+      "enabled": true
+    },
+    {
+      "id": "uRXibiiI1",
+      "title": "JENNA WHITAKER - uRXibiiI1",
+      "url": "https://cdn2.videy.co/uRXibiiI1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
