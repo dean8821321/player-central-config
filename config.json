@@ -1,5 +1,5 @@
 {
-  "version": 77,
+  "version": 78,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -35,6 +35,11 @@
     {
       "id": "0c949c38-375a-440a-a10b-996b4e6c1d31",
       "name": "KAYLEE SUTTON",
+      "enabled": true
+    },
+    {
+      "id": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
+      "name": "BRIANNA KELLER",
       "enabled": true
     }
   ],
