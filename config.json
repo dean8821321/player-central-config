@@ -1,5 +1,5 @@
 {
-  "version": 84,
+  "version": 85,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -227,6 +227,13 @@
       "title": "MARIE ROSE - azYVLXoK1",
       "url": "https://cdn2.videy.co/azYVLXoK1.mp4",
       "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
+      "enabled": true
+    },
+    {
+      "id": "AtrTzkTB1",
+      "title": "CHARLOTTE AMELIA - AtrTzkTB1",
+      "url": "https://cdn2.videy.co/AtrTzkTB1.mp4",
+      "pageId": "3de6722e-a491-479f-8f57-5a2dc228af0e",
       "enabled": true
     }
   ],
