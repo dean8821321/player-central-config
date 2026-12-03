@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -25,6 +25,11 @@
     {
       "id": "42e72b5a-b57c-4d56-a5d2-edf25789c326",
       "name": "FRIEND HUB",
+      "enabled": true
+    },
+    {
+      "id": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
+      "name": "JENNA WHITAKER",
       "enabled": true
     }
   ],
