@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -45,6 +45,11 @@
     {
       "id": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
       "name": "ZOE MITCHELL",
+      "enabled": true
+    },
+    {
+      "id": "8b5261de-2e04-47b1-9588-412673539f3b",
+      "name": "KEITH LEE",
       "enabled": true
     }
   ],
