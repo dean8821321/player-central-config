@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -12,11 +12,6 @@
     "selection": "random_on_save"
   },
   "pages": [
-    {
-      "id": "4d02a590-2931-40fa-aedb-a8709d9117cf",
-      "name": "SOL PETRONI",
-      "enabled": true
-    },
     {
       "id": "dcad69c0-da1e-4696-acde-398532655dcf",
       "name": "HANNAH KELLY",
@@ -41,9 +36,9 @@
   "videos": [
     {
       "id": "AUVSiSsy1",
-      "title": "SOL PETRONI - AUVSiSsy1",
+      "title": "My Video Player - AUVSiSsy1",
       "url": "https://cdn2.videy.co/AUVSiSsy1.mp4",
-      "pageId": "4d02a590-2931-40fa-aedb-a8709d9117cf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -69,9 +64,9 @@
     },
     {
       "id": "VjLKA2Zg1",
-      "title": "SOL PETRONI - VjLKA2Zg1",
+      "title": "My Video Player - VjLKA2Zg1",
       "url": "https://cdn.videy.co/VjLKA2Zg1.mp4",
-      "pageId": "4d02a590-2931-40fa-aedb-a8709d9117cf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -97,9 +92,9 @@
     },
     {
       "id": "ZH2b1wuB1",
-      "title": "SOL PETRONI - ZH2b1wuB1",
+      "title": "My Video Player - ZH2b1wuB1",
       "url": "https://cdn.videy.co/ZH2b1wuB1.mp4",
-      "pageId": "4d02a590-2931-40fa-aedb-a8709d9117cf",
+      "pageId": null,
       "enabled": true
     },
     {
@@ -125,9 +120,9 @@
     },
     {
       "id": "Hsb0CbjZ1",
-      "title": "SOL PETRONI - Hsb0CbjZ1",
+      "title": "My Video Player - Hsb0CbjZ1",
       "url": "https://cdn.videy.co/Hsb0CbjZ1.mp4",
-      "pageId": "4d02a590-2931-40fa-aedb-a8709d9117cf",
+      "pageId": null,
       "enabled": true
     },
     {
