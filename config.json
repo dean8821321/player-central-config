@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -319,6 +319,13 @@
       "title": "SHELBY HARMON - Exggjg0k1",
       "url": "https://cdn.videy.co/Exggjg0k1.mp4",
       "pageId": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
+      "enabled": true
+    },
+    {
+      "id": "SQyEhLog1",
+      "title": "BETHANY VANCE - SQyEhLog1",
+      "url": "https://cdn.videy.co/SQyEhLog1.mp4",
+      "pageId": "22764589-4586-493e-a205-cdd209e18949",
       "enabled": true
     }
   ],
