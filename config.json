@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -55,6 +55,11 @@
     {
       "id": "746f1439-972e-4b51-b108-f666b1e94843",
       "name": "MALLORY GRANT",
+      "enabled": true
+    },
+    {
+      "id": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
+      "name": "SHELBY HARMON",
       "enabled": true
     }
   ],
