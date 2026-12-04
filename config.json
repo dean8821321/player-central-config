@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -283,6 +283,13 @@
       "title": "CHARLOTTE AMELIA - 9Kk4yYH21",
       "url": "https://cdn.slicedrive.com/9Kk4yYH21.mp4",
       "pageId": "3de6722e-a491-479f-8f57-5a2dc228af0e",
+      "enabled": true
+    },
+    {
+      "id": "EOvHDOYv1",
+      "title": "MARIE ROSE - EOvHDOYv1",
+      "url": "https://cdn.slicedrive.com/EOvHDOYv1.mp4",
+      "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
       "enabled": true
     }
   ],
