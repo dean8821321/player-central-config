@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -354,6 +354,13 @@
       "title": "BRIANNA KELLER - 4PTJxAnk1",
       "url": "https://cdn.slicedrive.com/4PTJxAnk1.mp4",
       "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
+      "enabled": true
+    },
+    {
+      "id": "e7B0Nmlm1",
+      "title": "JENNA WHITAKER - e7B0Nmlm1",
+      "url": "https://cdn.slicedrive.com/e7B0Nmlm1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
