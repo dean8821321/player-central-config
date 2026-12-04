@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -417,6 +417,13 @@
       "title": "MALLORY GRANT - GU7haywf1",
       "url": "https://cdn.slicedrive.com/GU7haywf1.mp4",
       "pageId": "746f1439-972e-4b51-b108-f666b1e94843",
+      "enabled": true
+    },
+    {
+      "id": "gu50N97S1",
+      "title": "SHELBY HARMON - gu50N97S1",
+      "url": "https://cdn.slicedrive.com/gu50N97S1.mp4",
+      "pageId": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
       "enabled": true
     }
   ],
