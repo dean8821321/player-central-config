@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -333,6 +333,13 @@
       "title": "BETHANY VANCE - 469jz",
       "url": "https://qu.ax/x/469jz.mp4",
       "pageId": "22764589-4586-493e-a205-cdd209e18949",
+      "enabled": true
+    },
+    {
+      "id": "MH6X2MMl1",
+      "title": "SHELBY HARMON - MH6X2MMl1",
+      "url": "https://cdn.slicedrive.com/MH6X2MMl1.mp4",
+      "pageId": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
       "enabled": true
     }
   ],
