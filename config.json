@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -347,6 +347,13 @@
       "title": "MALLORY GRANT - 8NBAq6CP1",
       "url": "https://cdn.slicedrive.com/8NBAq6CP1.mp4",
       "pageId": "746f1439-972e-4b51-b108-f666b1e94843",
+      "enabled": true
+    },
+    {
+      "id": "4PTJxAnk1",
+      "title": "BRIANNA KELLER - 4PTJxAnk1",
+      "url": "https://cdn.slicedrive.com/4PTJxAnk1.mp4",
+      "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
       "enabled": true
     }
   ],
