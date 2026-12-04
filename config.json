@@ -1,5 +1,5 @@
 {
-  "version": 111,
+  "version": 112,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -410,6 +410,13 @@
       "title": "BETHANY VANCE - gwJTLc651",
       "url": "https://cdn.slicedrive.com/gwJTLc651.mp4",
       "pageId": "22764589-4586-493e-a205-cdd209e18949",
+      "enabled": true
+    },
+    {
+      "id": "GU7haywf1",
+      "title": "MALLORY GRANT - GU7haywf1",
+      "url": "https://cdn.slicedrive.com/GU7haywf1.mp4",
+      "pageId": "746f1439-972e-4b51-b108-f666b1e94843",
       "enabled": true
     }
   ],
