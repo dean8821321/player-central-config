@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -276,6 +276,13 @@
       "title": "JENNA WHITAKER - vmbaL58O1",
       "url": "https://cdn.slicedrive.com/vmbaL58O1.mp4",
       "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
+      "enabled": true
+    },
+    {
+      "id": "9Kk4yYH21",
+      "title": "CHARLOTTE AMELIA - 9Kk4yYH21",
+      "url": "https://cdn.slicedrive.com/9Kk4yYH21.mp4",
+      "pageId": "3de6722e-a491-479f-8f57-5a2dc228af0e",
       "enabled": true
     }
   ],
