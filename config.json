@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -50,6 +50,11 @@
     {
       "id": "8b5261de-2e04-47b1-9588-412673539f3b",
       "name": "KEITH LEE",
+      "enabled": true
+    },
+    {
+      "id": "746f1439-972e-4b51-b108-f666b1e94843",
+      "name": "MALLORY GRANT",
       "enabled": true
     }
   ],
