@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -247,6 +247,13 @@
       "id": "tGF0jDRV1",
       "title": "BRIANNA KELLER - tGF0jDRV1",
       "url": "https://cdn.slicedrive.com/tGF0jDRV1.mp4",
+      "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
+      "enabled": true
+    },
+    {
+      "id": "T9aLmlOn1",
+      "title": "BRIANNA KELLER - T9aLmlOn1",
+      "url": "https://cdn.slicedrive.com/T9aLmlOn1.mp4",
       "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
       "enabled": true
     }
