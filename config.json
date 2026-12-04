@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 111,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -403,6 +403,13 @@
       "title": "KEITH LEE - qWDJkEmU1",
       "url": "https://cdn.slicedrive.com/qWDJkEmU1.mp4",
       "pageId": "8b5261de-2e04-47b1-9588-412673539f3b",
+      "enabled": true
+    },
+    {
+      "id": "gwJTLc651",
+      "title": "BETHANY VANCE - gwJTLc651",
+      "url": "https://cdn.slicedrive.com/gwJTLc651.mp4",
+      "pageId": "22764589-4586-493e-a205-cdd209e18949",
       "enabled": true
     }
   ],
