@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -60,6 +60,11 @@
     {
       "id": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
       "name": "SHELBY HARMON",
+      "enabled": true
+    },
+    {
+      "id": "22764589-4586-493e-a205-cdd209e18949",
+      "name": "BETHANY VANCE",
       "enabled": true
     }
   ],
