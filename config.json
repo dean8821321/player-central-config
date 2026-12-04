@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -305,6 +305,13 @@
       "title": "MARIE ROSE - EOvHDOYv1",
       "url": "https://cdn.slicedrive.com/EOvHDOYv1.mp4",
       "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
+      "enabled": true
+    },
+    {
+      "id": "UrCqmr0f1",
+      "title": "MALLORY GRANT - UrCqmr0f1",
+      "url": "https://cdn.slicedrive.com/UrCqmr0f1.mp4",
+      "pageId": "746f1439-972e-4b51-b108-f666b1e94843",
       "enabled": true
     }
   ],
