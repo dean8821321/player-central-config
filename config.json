@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -262,6 +262,13 @@
       "title": "KEITH LEE - LyQAACfe1",
       "url": "https://cdn.slicedrive.com/LyQAACfe1.mp4",
       "pageId": "8b5261de-2e04-47b1-9588-412673539f3b",
+      "enabled": true
+    },
+    {
+      "id": "LYJKILPv1",
+      "title": "KAYLEE SUTTON - LYJKILPv1",
+      "url": "https://cdn.slicedrive.com/LYJKILPv1.mp4",
+      "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
       "enabled": true
     }
   ],
