@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -382,6 +382,13 @@
       "title": "MARIE ROSE - ITimFaPp1",
       "url": "https://cdn.slicedrive.com/ITimFaPp1.mp4",
       "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
+      "enabled": true
+    },
+    {
+      "id": "7W7svkPs1",
+      "title": "ZOE MITCHELL - 7W7svkPs1",
+      "url": "https://cdn.slicedrive.com/7W7svkPs1.mp4",
+      "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
       "enabled": true
     }
   ],
