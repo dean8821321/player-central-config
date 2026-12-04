@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -269,6 +269,13 @@
       "title": "KAYLEE SUTTON - LYJKILPv1",
       "url": "https://cdn.slicedrive.com/LYJKILPv1.mp4",
       "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
+      "enabled": true
+    },
+    {
+      "id": "vmbaL58O1",
+      "title": "JENNA WHITAKER - vmbaL58O1",
+      "url": "https://cdn.slicedrive.com/vmbaL58O1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
