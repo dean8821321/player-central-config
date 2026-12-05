@@ -1,5 +1,5 @@
 {
-  "version": 114,
+  "version": 115,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -431,6 +431,13 @@
       "title": "CHARLOTTE AMELIA - ElCTb7Lv1",
       "url": "https://cdn.slicedrive.com/ElCTb7Lv1.mp4",
       "pageId": "3de6722e-a491-479f-8f57-5a2dc228af0e",
+      "enabled": true
+    },
+    {
+      "id": "mbByDeII1",
+      "title": "ZOE MITCHELL - mbByDeII1",
+      "url": "https://cdn.slicedrive.com/mbByDeII1.mp4",
+      "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
       "enabled": true
     }
   ],
