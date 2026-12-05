@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -424,6 +424,13 @@
       "title": "SHELBY HARMON - gu50N97S1",
       "url": "https://cdn.slicedrive.com/gu50N97S1.mp4",
       "pageId": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
+      "enabled": true
+    },
+    {
+      "id": "ElCTb7Lv1",
+      "title": "CHARLOTTE AMELIA - ElCTb7Lv1",
+      "url": "https://cdn.slicedrive.com/ElCTb7Lv1.mp4",
+      "pageId": "3de6722e-a491-479f-8f57-5a2dc228af0e",
       "enabled": true
     }
   ],
