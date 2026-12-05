@@ -1,5 +1,5 @@
 {
-  "version": 119,
+  "version": 120,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -466,6 +466,13 @@
       "title": "JENNA WHITAKER - hdzjfGyJ1",
       "url": "https://cdn.slicedrive.com/hdzjfGyJ1.mp4",
       "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
+      "enabled": true
+    },
+    {
+      "id": "uM0JzC2L1",
+      "title": "KAYLEE SUTTON - uM0JzC2L1",
+      "url": "https://cdn.slicedrive.com/uM0JzC2L1.mp4",
+      "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
       "enabled": true
     }
   ],
