@@ -1,5 +1,5 @@
 {
-  "version": 118,
+  "version": 119,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -459,6 +459,13 @@
       "title": "MARIE ROSE - cbCNNW1d1",
       "url": "https://cdn.slicedrive.com/cbCNNW1d1.mp4",
       "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
+      "enabled": true
+    },
+    {
+      "id": "hdzjfGyJ1",
+      "title": "JENNA WHITAKER - hdzjfGyJ1",
+      "url": "https://cdn.slicedrive.com/hdzjfGyJ1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
