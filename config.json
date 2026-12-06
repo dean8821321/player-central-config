@@ -1,5 +1,5 @@
 {
-  "version": 120,
+  "version": 121,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -473,6 +473,13 @@
       "title": "KAYLEE SUTTON - uM0JzC2L1",
       "url": "https://cdn.slicedrive.com/uM0JzC2L1.mp4",
       "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
+      "enabled": true
+    },
+    {
+      "id": "8UHrazSs1",
+      "title": "BETHANY VANCE - 8UHrazSs1",
+      "url": "https://cdn.videy.co/8UHrazSs1.mp4",
+      "pageId": "22764589-4586-493e-a205-cdd209e18949",
       "enabled": true
     }
   ],
