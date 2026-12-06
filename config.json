@@ -1,5 +1,5 @@
 {
-  "version": 126,
+  "version": 127,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -515,6 +515,13 @@
       "title": "ZOE MITCHELL - kTEP1Od61",
       "url": "https://cdn.slicedrive.com/kTEP1Od61.mp4",
       "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
+      "enabled": true
+    },
+    {
+      "id": "x4MHjBh31",
+      "title": "BRIANNA KELLER - x4MHjBh31",
+      "url": "https://cdn.slicedrive.com/x4MHjBh31.mp4",
+      "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
       "enabled": true
     }
   ],
