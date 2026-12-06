@@ -1,5 +1,5 @@
 {
-  "version": 124,
+  "version": 125,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -501,6 +501,13 @@
       "title": "JENNA WHITAKER - DVl2dtzl1",
       "url": "https://cdn.videy.co/DVl2dtzl1.mp4",
       "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
+      "enabled": true
+    },
+    {
+      "id": "N533MaLv1",
+      "title": "KAYLEE SUTTON - N533MaLv1",
+      "url": "https://cdn.videy.co/N533MaLv1.mp4",
+      "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
       "enabled": true
     }
   ],
