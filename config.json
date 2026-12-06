@@ -1,5 +1,5 @@
 {
-  "version": 128,
+  "version": 129,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -529,6 +529,13 @@
       "title": "KEITH LEE - fIjsgLSM1",
       "url": "https://cdn.slicedrive.com/fIjsgLSM1.mp4",
       "pageId": "8b5261de-2e04-47b1-9588-412673539f3b",
+      "enabled": true
+    },
+    {
+      "id": "sxjgEGBf1",
+      "title": "MARIE ROSE - sxjgEGBf1",
+      "url": "https://cdn2.videy.co/sxjgEGBf1.mp4",
+      "pageId": "8128a8da-e29a-4e76-b807-4702b30128fd",
       "enabled": true
     }
   ],
