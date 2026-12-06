@@ -1,5 +1,5 @@
 {
-  "version": 125,
+  "version": 126,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -508,6 +508,13 @@
       "title": "KAYLEE SUTTON - N533MaLv1",
       "url": "https://cdn.videy.co/N533MaLv1.mp4",
       "pageId": "0c949c38-375a-440a-a10b-996b4e6c1d31",
+      "enabled": true
+    },
+    {
+      "id": "kTEP1Od61",
+      "title": "ZOE MITCHELL - kTEP1Od61",
+      "url": "https://cdn.slicedrive.com/kTEP1Od61.mp4",
+      "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
       "enabled": true
     }
   ],
