@@ -1,5 +1,5 @@
 {
-  "version": 123,
+  "version": 124,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -494,6 +494,13 @@
       "title": "SHELBY HARMON - Y7Yo1AUR1",
       "url": "https://cdn.videy.co/Y7Yo1AUR1.mp4",
       "pageId": "d47ebe6f-3e79-4eb1-b970-1df9453a9549",
+      "enabled": true
+    },
+    {
+      "id": "DVl2dtzl1",
+      "title": "JENNA WHITAKER - DVl2dtzl1",
+      "url": "https://cdn.videy.co/DVl2dtzl1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
