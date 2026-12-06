@@ -1,5 +1,5 @@
 {
-  "version": 121,
+  "version": 122,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -480,6 +480,13 @@
       "title": "BETHANY VANCE - 8UHrazSs1",
       "url": "https://cdn.videy.co/8UHrazSs1.mp4",
       "pageId": "22764589-4586-493e-a205-cdd209e18949",
+      "enabled": true
+    },
+    {
+      "id": "cCQuCRl11",
+      "title": "MALLORY GRANT - cCQuCRl11",
+      "url": "https://cdn2.videy.co/cCQuCRl11.mp4",
+      "pageId": "746f1439-972e-4b51-b108-f666b1e94843",
       "enabled": true
     }
   ],
