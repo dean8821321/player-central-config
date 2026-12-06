@@ -1,5 +1,5 @@
 {
-  "version": 127,
+  "version": 128,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -522,6 +522,13 @@
       "title": "BRIANNA KELLER - x4MHjBh31",
       "url": "https://cdn.slicedrive.com/x4MHjBh31.mp4",
       "pageId": "c5f26d89-a8c0-45aa-8b3f-9edfafc669b2",
+      "enabled": true
+    },
+    {
+      "id": "fIjsgLSM1",
+      "title": "KEITH LEE - fIjsgLSM1",
+      "url": "https://cdn.slicedrive.com/fIjsgLSM1.mp4",
+      "pageId": "8b5261de-2e04-47b1-9588-412673539f3b",
       "enabled": true
     }
   ],
