@@ -1,5 +1,5 @@
 {
-  "version": 130,
+  "version": 131,
   "site": {
     "title": "My Video Player",
     "defaultVideoId": "AUVSiSsy1"
@@ -543,6 +543,13 @@
       "title": "ZOE MITCHELL - L7B22Dne1",
       "url": "https://cdn.slicedrive.com/L7B22Dne1.mp4",
       "pageId": "aaf5267c-45d3-4faf-bbe6-81d2ff8a3001",
+      "enabled": true
+    },
+    {
+      "id": "f9UXumSs1",
+      "title": "JENNA WHITAKER - f9UXumSs1",
+      "url": "https://cdn.slicedrive.com/f9UXumSs1.mp4",
+      "pageId": "d4bf0178-0927-497a-9ff1-e392a3128a7c",
       "enabled": true
     }
   ],
